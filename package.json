@@ -1,0 +1,45 @@
+{
+	"name": "monochromia",
+	"displayName": "monochromia",
+	"description": "Black, elegant, modern, monochrome or colourful theme for VS Code and other interfaces.",
+	"version": "1.71.3",
+	"publisher": "gravadox",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/gravadox/monochromia"
+	},
+	"bugs": {
+		"type": "git",
+		"url": "https://github.com/gravadox/monochromia"
+	},
+	"homepage": "https://github.com/gravadox/monochromia",
+	"icon": "logo/theme-icon.png",
+	"galleryBanner": {
+		"color": "#090A0B",
+		"theme": "dark"
+	},
+	"engines": {
+		"vscode": "^1.68.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"monochrome",
+		"dark",
+		"dark theme",
+		"monochromia",
+		"sequoia theme",
+		"super dark theme",
+		"black"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Monochromia",
+				"uiTheme": "vs-dark",
+				"path": "./themes/monochrome.json"
+			}
+		]
+	}
+}
